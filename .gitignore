@@ -1,0 +1,77 @@
+# -----------------------------
+# Node & General
+# -----------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# Environment Variables
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+.env.*.local
+
+# Logs
+logs/
+*.log
+debug.log
+error.log
+*.out
+*.err
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# -----------------------------
+# Backend (Express)
+# -----------------------------
+/dist
+/build
+/tmp
+/.cache
+coverage/
+
+# PM2 logs
+.pids
+*.pid
+*.seed
+*.pid.lock
+
+# Uploads
+uploads/*
+!uploads/.gitkeep
+
+# -----------------------------
+# Frontend (React / Vite)
+# -----------------------------
+/frontend/node_modules/
+/frontend/dist/
+/frontend/build/
+/frontend/.vite
+/frontend/.parcel-cache
+frontend/.cache
+
+# Local dev
+*.local
+*.local.*
+
+# -----------------------------
+# Misc
+# -----------------------------
+*.tgz
+*.zip
+*.tar.gz
+*.patch
+*.bak
+*.orig
